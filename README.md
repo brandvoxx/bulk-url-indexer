@@ -1,0 +1,31 @@
+# Bulk URL Indexer
+
+Streamlit app for submitting and checking URLs via the Google Indexing API in bulk.
+
+## Features
+
+- Paste URLs or upload a CSV
+- Submit URLs for indexing or check their status
+- Live results table
+- Download results as CSV
+- Quota-aware (200 requests/day default)
+
+## Setup
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## Google Setup (one-time)
+
+1. Create a project in [Google Cloud Console](https://console.cloud.google.com)
+2. Enable the Indexing API
+3. Create a service account and download the JSON key
+4. Add the service account email as an **Owner** in Google Search Console
+
+## Deploy on Streamlit Community Cloud
+
+1. Fork this repo
+2. Go to [share.streamlit.io](https://share.streamlit.io)
+3. Connect the repo, set `app.py` as entry point
