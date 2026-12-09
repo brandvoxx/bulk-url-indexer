@@ -24,6 +24,12 @@ streamlit run app.py
 3. Create a service account and download the JSON key
 4. Add the service account email as an **Owner** in Google Search Console
 
+## Keep your key safe
+
+- The app reads the service account JSON from the upload box only. It does not save the file.
+- Never commit the key file. The `.gitignore` in this repo blocks common key file names, `.env` and Streamlit secrets.
+- If a key is ever pushed to a public repo, delete it in Google Cloud Console and create a new one.
+
 ## Deploy on Streamlit Community Cloud
 
 1. Fork this repo
