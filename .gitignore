@@ -1,0 +1,15 @@
+# Google service account keys and other secrets
+*service-account*.json
+*service_account*.json
+*credentials*.json
+client_secret*.json
+*.pem
+*.p12
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
