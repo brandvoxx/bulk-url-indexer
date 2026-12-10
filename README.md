@@ -30,6 +30,13 @@ streamlit run app.py
 - Never commit the key file. The `.gitignore` in this repo blocks common key file names, `.env` and Streamlit secrets.
 - If a key is ever pushed to a public repo, delete it in Google Cloud Console and create a new one.
 
+## Troubleshooting
+
+- `FORBIDDEN -- check GSC ownership`: the service account is not an Owner of that property in Google Search Console. Add its `client_email` as an Owner and run again.
+- `QUOTA_EXCEEDED`: you used up the daily Indexing API quota. Wait until the next day or request a higher quota from the link in the sidebar.
+- `Auth failed`: the uploaded file is not a valid service account key, or the Indexing API is not enabled in that Google Cloud project.
+- No URLs detected from a CSV: use a single column with the header `url` and one URL per row.
+
 ## Deploy on Streamlit Community Cloud
 
 1. Fork this repo
